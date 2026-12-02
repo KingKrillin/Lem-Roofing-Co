@@ -13,6 +13,9 @@ tailwind.config = {
         'patriot-dark': '#082a66',
         accent: '#C8102E',
         'accent-dark': '#9c0c23',
+        // Holiday lighting: warm-white bulb glow
+        glow: '#F6C26B',
+        'glow-soft': '#FFE9BF',
       },
       fontFamily: {
         display: ['"Bebas Neue"', 'sans-serif'],
